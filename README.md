@@ -1,7 +1,7 @@
 # rickroll
 If you ever find yourself getting rickrolled by your friend, try this. It teaches them basic python and adds a friendly gift.
 
-Once my brother emailed me the link to the rickroll, and I wanted to rickroll him back, back then i didn't have the power of python. I needed him to click on a link that wasn't too suspicious that he might be suspicious of malware, but also not too obvious so that he won't have any suspicion of rickrolls. So I was set on my inspiring journey to make this.
+Once, my brother emailed me the link to the rickroll, and I wanted to rickroll him back, back then i didn't have the power of python. I needed him to click on a link that wasn't too suspicious that he might be suspicious of malware, but also not too obvious so that he won't have any suspicion of rickrolls. So I was set on my inspiring journey to make this.
 
 This is a rickroll disguised as a friendly youtube tutorial on python. It is text based. 
 
